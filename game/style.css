@@ -1,0 +1,30 @@
+/* Emberwild — page chrome around the canvas. The game itself is drawn on the canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10160e;
+  color: #e8f0dc;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  background: #5d8f43;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  image-rendering: auto;
+}
+#help {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  color: #b9cba4;
+  text-align: center;
+}
