@@ -1,10 +1,10 @@
 # Emberwild — Survive the Long Night
 
-[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![rank](https://make.fun/badge/best-survival-game-20261130-2200/kui123456789/makefun-survival-game/rank.svg)](https://make.fun/c/best-survival-game-20261130-2200)
-[![reward](https://make.fun/badge/best-survival-game-20261130-2200/kui123456789/makefun-survival-game/reward.svg)](https://make.fun/c/best-survival-game-20261130-2200)
+[![make.fun](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/kui123456789/makefun-survival-game/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/kui123456789/makefun-survival-game/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
-A complete 2D canvas survival game, built for the [make.fun best survival game bounty](https://make.fun/c/best-survival-game-20261130-2200). One survivor, one valley, one long night.
+A complete 2D canvas survival game, built for the [make.fun best survival game bounty](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200). One survivor, one valley, one long night.
 
 ## Play
 
